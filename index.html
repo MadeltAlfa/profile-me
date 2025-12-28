@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light" class="scroll-smooth">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Portfolio Saya</title>
+
+      <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+
+      <!-- Custom CSS -->
+      <link href="css/style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="bg-base-200 min-h-screen flex flex-col relative">
+
+      <!-- Navbar dengan backdrop blur -->
+      <div class="navbar bg-base-100/80 backdrop-blur-lg shadow-lg sticky top-0 z-50 px-4 md:px-10" id="mainNavbar">
+            <div class="flex-1">
+                  <a class="btn btn-ghost text-xl font-bold hover:scale-105 transition-transform">
+                        <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                              Portofolio.
+                        </span>
+                  </a>
+            </div>
+            <div class="flex-none">
+                  <ul class="menu menu-horizontal px-1 gap-2">
+                        <li class="menu-item"><a href="#projects"
+                                    class="nav-item font-medium hover:text-primary transition-colors">Project</a></li>
+                        <li class="menu-item"><a href="#cert"
+                                    class="nav-item font-medium hover:text-primary transition-colors">Sertifikat</a>
+                        </li>
+                        <li class="menu-item"><a href="#contact"
+                                    class="nav-item font-medium hover:text-primary transition-colors">Kontak</a></li>
+                  </ul>
+            </div>
+      </div>
+
+      <!-- Hero Section dengan full width image -->
+      <div class="relative" id="home">
+            <!-- Full width hero image with gradient fade -->
+            <div class="hero-image-container">
+                  <!-- <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1920&h=600&fit=crop"
+                        alt="Developer workspace" class="hero-image" /> -->
+                  <img src="images/background.jpg" alt="Developer workspace" class="hero-image" />
+                  <div class="hero-image-gradient"></div>
+            </div>
+
+            <!-- Content overlay -->
+            <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="text-center text-white max-w-4xl px-4 z-10"
+                        style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">
+                        <h1 class="text-5xl md:text-7xl font-bold mb-4 animate-on-scroll show stagger-1">
+                              <span
+                                    class="bg-gradient-to-r from-white via-blue-100 to-white bg-clip-text text-transparent">
+                                    Halo, Saya Nanda!
+                              </span>
+                        </h1>
+                        <p class="text-xl md:text-2xl mb-6 animate-on-scroll show stagger-2">
+                              <span class="font-bold text-blue-200">Full Stack Developer</span> yang bersemangat
+                              membangun aplikasi web yang efisien dan user-friendly.
+                        </p>
+                  </div>
+            </div>
+      </div>
+
+      <!-- Content Section -->
+      <div class="bg-base-100 py-16 geometric-bg relative">
+            <!-- Decorative circles -->
+            <div class="absolute top-20 left-10 w-20 h-20 bg-primary/10 rounded-full blur-2xl animate-float"></div>
+            <div class="absolute bottom-20 right-10 w-32 h-32 bg-secondary/10 rounded-full blur-3xl animate-float"
+                  style="animation-delay: 1s;"></div>
+
+            <div class="max-w-4xl mx-auto px-4 relative z-10">
+                  <div class="text-center mb-8">
+                        <p class="text-lg text-base-content/80 animate-on-scroll show stagger-2">
+                              Berpengalaman dalam ekosistem Laravel dan pengembangan IoT. Selalu ingin belajar teknologi
+                              baru.
+                        </p>
+
+                        <!-- Stats dengan animasi -->
+                        <div class="stats shadow-xl my-8 animate-on-scroll show stagger-3 bg-base-100">
+                              <div class="stat place-items-center">
+                                    <div class="stat-title">Projects</div>
+                                    <div class="stat-value text-primary">15+</div>
+                                    <div class="stat-desc">Completed</div>
+                              </div>
+                              <div class="stat place-items-center">
+                                    <div class="stat-title">Experience</div>
+                                    <div class="stat-value text-secondary">1</div>
+                                    <div class="stat-desc">Years</div>
+                              </div>
+                              <div class="stat place-items-center">
+                                    <div class="stat-title">Clients</div>
+                                    <div class="stat-value text-accent">3+</div>
+                                    <div class="stat-desc">Happy</div>
+                              </div>
+                        </div>
+
+                        <div class="divider animate-on-scroll show stagger-4">Minat & Keahlian</div>
+
+                        <div class="flex flex-wrap justify-center gap-3 mb-8 animate-on-scroll show stagger-5">
+                              <div class="badge badge-primary badge-lg p-4 skill-badge cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none"
+                                          viewBox="0 0 24 24" stroke="currentColor">
+                                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                                    </svg>
+                                    Web Development
+                              </div>
+                              <div class="badge badge-secondary badge-lg p-4 skill-badge cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none"
+                                          viewBox="0 0 24 24" stroke="currentColor">
+                                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                    IoT Integration
+                              </div>
+                              <div class="badge badge-accent badge-lg p-4 skill-badge cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none"
+                                          viewBox="0 0 24 24" stroke="currentColor">
+                                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+                                    </svg>
+                                    UI/UX Design
+                              </div>
+                              <div class="badge badge-neutral badge-lg p-4 skill-badge cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none"
+                                          viewBox="0 0 24 24" stroke="currentColor">
+                                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                                    </svg>
+                                    Cloud Computing
+                              </div>
+                              <div class="badge badge-outline badge-lg p-4 skill-badge cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none"
+                                          viewBox="0 0 24 24" stroke="currentColor">
+                                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                                    </svg>
+                                    Cybersecurity
+                              </div>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary btn-lg mt-4 gap-2 glow-on-hover shadow-xl">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                          d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                              </svg>
+                              Hubungi Saya
+                        </a>
+                  </div>
+            </div>
+      </div>
+
+      <!-- Projects Section -->
+      <section id="projects" class="py-20 px-4 md:px-10 relative overflow-hidden">
+            <!-- Background decoration -->
+            <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
+
+            <div class="relative z-10">
+                  <div class="text-center mb-12">
+                        <div class="inline-block">
+                              <h2 class="text-4xl md:text-5xl font-bold mb-4 animate-on-scroll">
+                                    <span
+                                          class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                                          Project Terbaru
+                                    </span>
+                              </h2>
+                              <div class="h-1 w-32 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full">
+                              </div>
+                        </div>
+                        <p class="mt-4 text-base-content/70 animate-on-scroll">Beberapa project yang telah saya kerjakan
+                        </p>
+                  </div>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                        <!-- Project Card 1: Circle Coffee -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/circle-coffee.jpg" alt="Circle Coffee Project"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                                    <div class="absolute top-4 right-4">
+                                          <div class="badge badge-secondary badge-lg shadow-lg">NEW</div>
+                                    </div>
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Circle Coffee</h2>
+                                    <p class="text-base-content/70">Desain UI/UX untuk aplikasi coffee shop dengan
+                                          konsep modern dan minimalis.</p>
+
+                                    <div class="divider my-2"></div>
+
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Figma</div>
+                                          <div class="badge badge-outline badge-lg">UI/UX</div>
+                                          <div class="badge badge-outline badge-lg">Prototype</div>
+                                    </div>
+
+                                    <div class="card-actions justify-end items-center mt-2">
+                                          <a href="https://www.figma.com/proto/fklWbpEXOvXtrFG7z28AYK/Tugas-Desain-Grafis?node-id=1-3&starting-point-node-id=1%3A3"
+                                                target="_blank" class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                                      viewBox="0 0 24 24" stroke="currentColor">
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2"
+                                                            d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                                </svg>
+                                                Demo
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project Card 2: Smart Home Dashboard -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/dashboard-iot.png" alt="Project 2"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Smart Home Dashboard</h2>
+                                    <p class="text-base-content/70">Sistem monitoring suhu dan kelembaban realtime
+                                          menggunakan ESP32 dan MQTT.</p>
+
+                                    <div class="divider my-2"></div>
+
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">IoT</div>
+                                          <div class="badge badge-outline badge-lg">Vue.js</div>
+                                          <div class="badge badge-outline badge-lg">MQTT</div>
+                                    </div>
+
+                                    <div class="card-actions justify-end items-center mt-2">
+                                          <a href="#" class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project Card 3: Sistem Absensi QR -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://placehold.co/600x400/f59e0b/ffffff?text=N8N" alt="Project 3"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">N8N</h2>
+                                    <p class="text-base-content/70">Mengajar materi AI Optimasi dengan N8N.</p>
+
+                                    <div class="divider my-2"></div>
+
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">API</div>
+                                          <div class="badge badge-outline badge-lg">Telegram</div>
+                                          <div class="badge badge-outline badge-lg">GCP</div>
+                                    </div>
+
+                                    <div class="card-actions justify-end items-center mt-2">
+                                          <a href="#" class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                                      viewBox="0 0 24 24" stroke="currentColor">
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2"
+                                                            d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                </svg>
+                                                Detail
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 4: Nurema -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/nurema.jpg" alt="Nurema"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                                    <div class="absolute top-4 right-4">
+                                          <div class="badge badge-secondary badge-lg shadow-lg">LIVE</div>
+                                    </div>
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Nurema</h2>
+                                    <p class="text-base-content/70">Website untuk tes online UNY - Penalaran Numerik</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Web</div>
+                                          <div class="badge badge-outline badge-lg">Laravel</div>
+                                          <div class="badge badge-outline badge-lg">Yajra</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://nurema.my.id/" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                                      viewBox="0 0 24 24" stroke="currentColor">
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2"
+                                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                                </svg>
+                                                Lihat
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 5: HELPDESK UNWAHAS -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/helpdesk.jpg" alt="HELPDESK"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                                    <div class="absolute top-4 right-4">
+                                          <div class="badge badge-secondary badge-lg shadow-lg">LIVE</div>
+                                    </div>
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">HELPDESK UNWAHAS</h2>
+                                    <p class="text-base-content/70">Sistem helpdesk untuk manajemen tiket dan dukungan
+                                          teknis.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Laravel</div>
+                                          <div class="badge badge-outline badge-lg">MySQL</div>
+                                          <div class="badge badge-outline badge-lg">Yajra</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://helpdesk.unwahas.ac.id/" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                                      viewBox="0 0 24 24" stroke="currentColor">
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2"
+                                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                                </svg>
+                                                Lihat
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 6: Web Profile MES Kendal -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/meskendal.jpg" alt="MES Kendal"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                                    <div class="absolute top-4 right-4">
+                                          <div class="badge badge-secondary badge-lg shadow-lg">LIVE</div>
+                                    </div>
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Web Profile MES Kendal</h2>
+                                    <p class="text-base-content/70">Website profil organisasi Masyarakat Ekonomi Syariah
+                                          Kendal.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Web</div>
+                                          <div class="badge badge-outline badge-lg">Company Profile</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://meskendal.org/" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                                      viewBox="0 0 24 24" stroke="currentColor">
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2"
+                                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                                </svg>
+                                                Lihat
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 7: Laravel Booking Warnet -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://placehold.co/600x400/7c3aed/ffffff?text=Warnet+Booking"
+                                          alt="Warnet"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Laravel Booking Warnet</h2>
+                                    <p class="text-base-content/70">Sistem booking warnet Byte Cafe dengan manajemen
+                                          waktu.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Laravel</div>
+                                          <div class="badge badge-outline badge-lg">MySQL</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://github.com/MadeltAlfa/warnet_byte_cafe" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 8: Sistem Hidroponik IoT -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://raw.githubusercontent.com/MadeltAlfa/hidroponik_iot/refs/heads/main/hidroponik_bb.png"
+                                          alt="Hidroponik"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Sistem Hidroponik Pintar</h2>
+                                    <p class="text-base-content/70">Monitoring hidroponik berbasis IoT dengan sensor
+                                          otomatis.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">IoT</div>
+                                          <div class="badge badge-outline badge-lg">ESP32</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://github.com/MadeltAlfa/hidroponik_iot" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 9: PKM Kualitas Udara -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/pkm.jpg" alt="PKM"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                                    <div class="absolute top-4 right-4">
+                                          <div class="badge badge-accent badge-lg shadow-lg">PKM</div>
+                                    </div>
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">PKM Kualitas Udara IoT</h2>
+                                    <p class="text-base-content/70">Program Kreativitas Mahasiswa - Monitoring kualitas
+                                          udara.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">IoT</div>
+                                          <div class="badge badge-outline badge-lg">Raspberry Pi</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://github.com/MadeltAlfa/kualitas_udara_iot" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 10: Flutter Pelacakan Produk -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/flutter.jpg" alt="Flutter"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Pelacakan Produk</h2>
+                                    <p class="text-base-content/70">Flutter frontend + Node.js backend API.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Flutter</div>
+                                          <div class="badge badge-outline badge-lg">Node.js</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://github.com/MadeltAlfa/pelacakan_produk" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 11: Manajemen Inventaris -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://placehold.co/600x400/ea580c/ffffff?text=Inventaris"
+                                          alt="Inventaris"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Manajemen Inventaris</h2>
+                                    <p class="text-base-content/70">Sistem inventaris produk berbasis PHP Native.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">PHP</div>
+                                          <div class="badge badge-outline badge-lg">MySQL</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://github.com/MadeltAlfa/manajemen_produk" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 12: UI/UX Klinik Pratama -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://placehold.co/600x400/ec4899/ffffff?text=Klinik+Pratama"
+                                          alt="Klinik"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">UI/UX Klinik Pratama</h2>
+                                    <p class="text-base-content/70">Desain UI/UX aplikasi pasien Klinik Pratama.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Figma</div>
+                                          <div class="badge badge-outline badge-lg">UI/UX</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://www.figma.com/proto/IdnkjUs9ysGOWwRs4wHgZp/Tugas-IMK?t=VyU8fVtq1JgLxCSc-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=2016-77"
+                                                target="_blank" class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                                      viewBox="0 0 24 24" stroke="currentColor">
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                                </svg>
+                                                Demo
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 13: Java Apotek -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://private-user-images.githubusercontent.com/157506734/413582887-fcb56017-1d92-476f-884a-0376c615d466.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjY1NjI4NDksIm5iZiI6MTc2NjU2MjU0OSwicGF0aCI6Ii8xNTc1MDY3MzQvNDEzNTgyODg3LWZjYjU2MDE3LTFkOTItNDc2Zi04ODRhLTAzNzZjNjE1ZDQ2Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMjI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTIyNFQwNzQ5MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05OWM1MmY5YzYyOGJkNTMxNGEyNjY4MzU2NDAwYTk5M2VkZmY4ZWZiNjMxNzEyZWFmZjMxZmJlYTNkODMzYjIzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.xR0cKAk2RquMYzYF0wpyrUFY8ncqMw7aiQOvHwnBmCo"
+                                          alt="Java Apotek"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Java Apotek Sistem</h2>
+                                    <p class="text-base-content/70">Sistem manajemen apotek berbasis Java dengan GUI.
+                                    </p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Java</div>
+                                          <div class="badge badge-outline badge-lg">Desktop</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://github.com/MadeltAlfa/Java_Apotek_Sistem" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 14: Kotlin Country Info -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="images/kotlin.jpg" alt="Kotlin"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Country Info Kotlin</h2>
+                                    <p class="text-base-content/70">Aplikasi Android menampilkan info negara dunia.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Kotlin</div>
+                                          <div class="badge badge-outline badge-lg">Android</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://github.com/MadeltAlfa/countryinfo_kotlin" target="_blank"
+                                                class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                      fill="currentColor" viewBox="0 0 24 24">
+                                                      <path
+                                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                                </svg>
+                                                Github
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 15: Linux Remastering -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://raw.githubusercontent.com/MadeltAlfa/linux-ubuntu-portofolio/refs/heads/main/linux-ubuntu.png"
+                                          alt="Linux"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">Remastering Linux Ubuntu</h2>
+                                    <p class="text-base-content/70">Custom Linux Ubuntu distribution dengan optimasi.
+                                    </p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Linux</div>
+                                          <div class="badge badge-outline badge-lg">Ubuntu</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <a href="https://drive.google.com/drive/folders/1wXak_TQCyb6mYk3Sm_mM42eH8CzzqqFT"
+                                                target="_blank" class="btn btn-sm btn-primary gap-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
+                                                      viewBox="0 0 24 24" stroke="currentColor">
+                                                      <path stroke-linecap="round" stroke-linejoin="round"
+                                                            stroke-width="2"
+                                                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                                                </svg>
+                                                Download
+                                          </a>
+                                    </div>
+                              </div>
+                        </div>
+
+                        <!-- Project 16: SIKAWAN & WISUDA -->
+                        <div class="card bg-base-100 shadow-2xl card-hover animate-on-scroll glow-on-hover">
+                              <figure class="relative overflow-hidden">
+                                    <img src="https://placehold.co/600x400/0369a1/ffffff?text=SIKAWAN" alt="SIKAWAN"
+                                          class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" />
+                              </figure>
+                              <div class="card-body">
+                                    <h2 class="card-title text-2xl">SIKAWAN & WISUDA UNWAHAS</h2>
+                                    <p class="text-base-content/70">Sistem informasi akademik dan wisuda kampus.</p>
+                                    <div class="divider my-2"></div>
+                                    <div class="flex flex-wrap gap-2 mb-4">
+                                          <div class="badge badge-outline badge-lg">Laravel</div>
+                                          <div class="badge badge-outline badge-lg">Web App</div>
+                                          <div class="badge badge-outline badge-lg">Yajra</div>
+                                    </div>
+                                    <div class="card-actions justify-end">
+                                          <span class="badge badge-ghost">Private Project</span>
+                                    </div>
+                              </div>
+                        </div>
+
+                  </div>
+            </div>
+      </section>
+
+      <!-- Certification Section -->
+      <section id="cert" class="py-20 px-4 md:px-10 bg-base-100 relative overflow-hidden">
+            <div class="absolute top-10 left-10 w-72 h-72 bg-accent/5 rounded-full blur-3xl"></div>
+
+            <div class="relative z-10">
+                  <div class="text-center mb-12">
+                        <div class="inline-block">
+                              <h2 class="text-4xl md:text-5xl font-bold mb-4 animate-on-scroll">
+                                    <span
+                                          class="bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent">
+                                          Sertifikasi & Penghargaan
+                                    </span>
+                              </h2>
+                              <div class="h-1 w-32 bg-gradient-to-r from-secondary to-accent mx-auto rounded-full">
+                              </div>
+                        </div>
+                        <p class="mt-4 text-base-content/70 animate-on-scroll">Pencapaian dan kredensial profesional</p>
+                  </div>
+
+                  <div class="max-w-5xl mx-auto">
+                        <div class="overflow-x-auto border rounded-2xl shadow-2xl animate-on-scroll">
+                              <table class="table w-full">
+                                    <thead class="bg-gradient-to-r from-primary to-secondary text-primary-content">
+                                          <tr>
+                                                <th class="text-base">
+                                                      <svg xmlns="http://www.w3.org/2000/svg"
+                                                            class="h-5 w-5 inline mr-2" fill="none" viewBox="0 0 24 24"
+                                                            stroke="currentColor">
+                                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                                  stroke-width="2"
+                                                                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                                      </svg>
+                                                      Tahun
+                                                </th>
+                                                <th class="text-base">
+                                                      <svg xmlns="http://www.w3.org/2000/svg"
+                                                            class="h-5 w-5 inline mr-2" fill="none" viewBox="0 0 24 24"
+                                                            stroke="currentColor">
+                                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                                  stroke-width="2"
+                                                                  d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                                                      </svg>
+                                                      Nama Sertifikat
+                                                </th>
+                                                <th class="text-base">
+                                                      <svg xmlns="http://www.w3.org/2000/svg"
+                                                            class="h-5 w-5 inline mr-2" fill="none" viewBox="0 0 24 24"
+                                                            stroke="currentColor">
+                                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                                  stroke-width="2"
+                                                                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                                                      </svg>
+                                                      Penyelenggara
+                                                </th>
+                                                <th class="text-base">
+                                                      <svg xmlns="http://www.w3.org/2000/svg"
+                                                            class="h-5 w-5 inline mr-2" fill="none" viewBox="0 0 24 24"
+                                                            stroke="currentColor">
+                                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                                  stroke-width="2"
+                                                                  d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                                      </svg>
+                                                      Kredensial
+                                                </th>
+                                          </tr>
+                                    </thead>
+                                    <tbody>
+                                          <tr class="hover:bg-base-200 transition-colors">
+                                                <th class="text-lg">
+                                                      <div class="badge badge-primary badge-lg">2024</div>
+                                                </th>
+                                                <td>
+                                                      <div class="flex items-center gap-3">
+                                                            <div class="avatar">
+                                                                  <div
+                                                                        class="mask mask-squircle w-12 h-12 bg-primary/10 flex items-center justify-center">
+                                                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                                                              class="h-6 w-6 text-primary" fill="none"
+                                                                              viewBox="0 0 24 24" stroke="currentColor">
+                                                                              <path stroke-linecap="round"
+                                                                                    stroke-linejoin="round"
+                                                                                    stroke-width="2"
+                                                                                    d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                                                                        </svg>
+                                                                  </div>
+                                                            </div>
+                                                            <div>
+                                                                  <div class="font-bold">Google Cloud Associate Engineer
+                                                                  </div>
+                                                                  <div class="text-sm opacity-50">Cloud Infrastructure &
+                                                                        Services</div>
+                                                            </div>
+                                                      </div>
+                                                </td>
+                                                <td>
+                                                      <span class="badge badge-ghost badge-lg">Google Cloud
+                                                            Platform</span>
+                                                </td>
+                                                <td>
+                                                      <a href="#" class="btn btn-sm btn-primary gap-2">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                                  fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                                  <path stroke-linecap="round" stroke-linejoin="round"
+                                                                        stroke-width="2"
+                                                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                                                  <path stroke-linecap="round" stroke-linejoin="round"
+                                                                        stroke-width="2"
+                                                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                                            </svg>
+                                                            Lihat
+                                                      </a>
+                                                </td>
+                                          </tr>
+                                          <tr class="hover:bg-base-200 transition-colors">
+                                                <th class="text-lg">
+                                                      <div class="badge badge-secondary badge-lg">2023</div>
+                                                </th>
+                                                <td>
+                                                      <div class="flex items-center gap-3">
+                                                            <div class="avatar">
+                                                                  <div
+                                                                        class="mask mask-squircle w-12 h-12 bg-secondary/10 flex items-center justify-center">
+                                                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                                                              class="h-6 w-6 text-secondary" fill="none"
+                                                                              viewBox="0 0 24 24" stroke="currentColor">
+                                                                              <path stroke-linecap="round"
+                                                                                    stroke-linejoin="round"
+                                                                                    stroke-width="2"
+                                                                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                                                                        </svg>
+                                                                  </div>
+                                                            </div>
+                                                            <div>
+                                                                  <div class="font-bold">Laravel Expert Developer</div>
+                                                                  <div class="text-sm opacity-50">Advanced PHP Framework
+                                                                        Mastery</div>
+                                                            </div>
+                                                      </div>
+                                                </td>
+                                                <td>
+                                                      <span class="badge badge-ghost badge-lg">Udemy</span>
+                                                </td>
+                                                <td>
+                                                      <a href="#" class="btn btn-sm btn-primary gap-2">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                                  fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                                  <path stroke-linecap="round" stroke-linejoin="round"
+                                                                        stroke-width="2"
+                                                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                                                  <path stroke-linecap="round" stroke-linejoin="round"
+                                                                        stroke-width="2"
+                                                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                                            </svg>
+                                                            Lihat
+                                                      </a>
+                                                </td>
+                                          </tr>
+                                          <tr class="hover:bg-base-200 transition-colors">
+                                                <th class="text-lg">
+                                                      <div class="badge badge-accent badge-lg">2023</div>
+                                                </th>
+                                                <td>
+                                                      <div class="flex items-center gap-3">
+                                                            <div class="avatar">
+                                                                  <div
+                                                                        class="mask mask-squircle w-12 h-12 bg-accent/10 flex items-center justify-center">
+                                                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                                                              class="h-6 w-6 text-accent" fill="none"
+                                                                              viewBox="0 0 24 24" stroke="currentColor">
+                                                                              <path stroke-linecap="round"
+                                                                                    stroke-linejoin="round"
+                                                                                    stroke-width="2"
+                                                                                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                                                                        </svg>
+                                                                  </div>
+                                                            </div>
+                                                            <div>
+                                                                  <div class="font-bold">Junior Web Developer (JWD)
+                                                                  </div>
+                                                                  <div class="text-sm opacity-50">Professional
+                                                                        Certification</div>
+                                                            </div>
+                                                      </div>
+                                                </td>
+                                                <td>
+                                                      <span class="badge badge-ghost badge-lg">BNSP</span>
+                                                </td>
+                                                <td>
+                                                      <a href="#" class="btn btn-sm btn-primary gap-2">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                                                  fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                                  <path stroke-linecap="round" stroke-linejoin="round"
+                                                                        stroke-width="2"
+                                                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                                                  <path stroke-linecap="round" stroke-linejoin="round"
+                                                                        stroke-width="2"
+                                                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                                            </svg>
+                                                            Lihat
+                                                      </a>
+                                                </td>
+                                          </tr>
+                                    </tbody>
+                              </table>
+                        </div>
+
+                        <!-- Additional achievements -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+                              <div
+                                    class="card bg-gradient-to-br from-primary/10 to-primary/5 shadow-lg animate-on-scroll">
+                                    <div class="card-body items-center text-center">
+                                          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-primary mb-2"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+                                          </svg>
+                                          <h3 class="card-title text-2xl">3+</h3>
+                                          <p class="text-base-content/70">Penghargaan</p>
+                                    </div>
+                              </div>
+                              <div
+                                    class="card bg-gradient-to-br from-secondary/10 to-secondary/5 shadow-lg animate-on-scroll">
+                                    <div class="card-body items-center text-center">
+                                          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-secondary mb-2"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                                                <path
+                                                      d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" />
+                                          </svg>
+                                          <h3 class="card-title text-2xl">5+</h3>
+                                          <p class="text-base-content/70">Sertifikasi</p>
+                                    </div>
+                              </div>
+                              <div
+                                    class="card bg-gradient-to-br from-accent/10 to-accent/5 shadow-lg animate-on-scroll">
+                                    <div class="card-body items-center text-center">
+                                          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-accent mb-2"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                          </svg>
+                                          <h3 class="card-title text-2xl">10+</h3>
+                                          <p class="text-base-content/70">Workshop</p>
+                                    </div>
+                              </div>
+                        </div>
+                  </div>
+            </div>
+      </section>
+
+      <!-- Contact Section dengan gradient -->
+      <section id="contact" class="py-24 px-4 gradient-bg text-white text-center relative overflow-hidden">
+            <!-- Decorative elements -->
+            <div class="absolute top-10 left-10 w-40 h-40 bg-white/10 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-10 right-10 w-60 h-60 bg-white/10 rounded-full blur-3xl animate-float"
+                  style="animation-delay: 1.5s;"></div>
+
+            <div class="max-w-3xl mx-auto relative z-10">
+                  <div class="animate-on-scroll">
+                        <div class="inline-block mb-4">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto mb-4 animate-float"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                          d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                              </svg>
+                        </div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-4">Tertarik bekerja sama?</h2>
+                        <p class="mb-8 text-lg opacity-90">Saya terbuka untuk proyek freelance atau kesempatan kerja
+                              full-time. Mari berkolaborasi untuk membuat sesuatu yang luar biasa!</p>
+                  </div>
+
+                  <div class="flex flex-wrap gap-4 justify-center mb-8 animate-on-scroll">
+                        <div class="stats shadow-2xl bg-white/10 backdrop-blur-lg text-white">
+                              <div class="stat place-items-center">
+                                    <div class="stat-title text-white/80">Response Time</div>
+                                    <div class="stat-value text-2xl">&lt; 24h</div>
+                              </div>
+                        </div>
+                        <div class="stats shadow-2xl bg-white/10 backdrop-blur-lg text-white">
+                              <div class="stat place-items-center">
+                                    <div class="stat-title text-white/80">Availability</div>
+                                    <div class="stat-value text-2xl">Open</div>
+                              </div>
+                        </div>
+                  </div>
+
+                  <div class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll">
+                        <a href="mailto:Nanda@example.com"
+                              class="btn btn-lg bg-white text-purple-600 hover:bg-gray-100 border-none shadow-2xl gap-2 glow-on-hover">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                          d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                              </svg>
+                              Kirim Email
+                        </a>
+                        <a href="emailto:nannraamdh@gmail.com"
+                              class="btn btn-lg btn-outline border-white text-white hover:bg-white hover:text-purple-600 shadow-2xl gap-2">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                          d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                              </svg>
+                              Download CV
+                        </a>
+                  </div>
+            </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer footer-center p-10 bg-base-300 text-base-content">
+            <nav class="grid grid-flow-col gap-6">
+                  <a href="#home" class="link link-hover hover:text-primary transition-colors font-medium">Home</a>
+                  <a href="#projects"
+                        class="link link-hover hover:text-primary transition-colors font-medium">Projects</a>
+                  <a href="#cert"
+                        class="link link-hover hover:text-primary transition-colors font-medium">Certifications</a>
+                  <a href="#contact"
+                        class="link link-hover hover:text-primary transition-colors font-medium">Contact</a>
+            </nav>
+            <nav>
+                  <div class="grid grid-flow-col gap-6">
+                        <a href="#"
+                              class="btn btn-circle btn-ghost hover:bg-primary hover:text-primary-content transition-all">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                          d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                              </svg>
+                        </a>
+                        <a href="#"
+                              class="btn btn-circle btn-ghost hover:bg-primary hover:text-primary-content transition-all">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                          d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                              </svg>
+                        </a>
+                        <a href="#"
+                              class="btn btn-circle btn-ghost hover:bg-primary hover:text-primary-content transition-all">
+                              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                          d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                              </svg>
+                        </a>
+                  </div>
+            </nav>
+            <aside class="mt-4">
+                  <p class="font-medium">Copyright © 2025 - Dibuat dengan <span class="text-red-500">❤</span> oleh Nanda
+                        Developer</p>
+                  <p class="text-sm opacity-70 mt-2">All rights reserved</p>
+            </aside>
+      </footer>
+
+      <!-- Scroll to Top Button -->
+      <button id="scrollToTopBtn"
+            class="btn btn-circle btn-primary fixed bottom-8 right-8 shadow-2xl translate-y-20 opacity-0 transition-all duration-300 z-50 hover:scale-110"
+            onclick="scrollToTop()">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+            </svg>
+      </button>
+
+      <!-- Custom JavaScript -->
+      <script src="js/main.js"></script>
+</body>
+
+</html>
