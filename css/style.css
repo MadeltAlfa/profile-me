@@ -297,3 +297,30 @@ body {
 .glow-on-hover:hover {
     box-shadow: 0 0 30px rgba(99, 102, 241, 0.6);
 }
+
+/* Responsive adjustments for mobile devices up to 412x915 */
+@media (max-width: 412px) {
+    .hero-image-container {
+        height: 100dvh;
+        min-height: 600px;
+    }
+
+    .geometric-bg::before {
+        width: 150px;
+        height: 150px;
+        top: -50px;
+        right: -50px;
+    }
+
+    .geometric-bg::after {
+        width: 100px;
+        height: 100px;
+        bottom: -50px;
+        left: -50px;
+    }
+
+    .skill-badge {
+        padding: 0.75rem !important;
+        font-size: 0.85rem !important;
+    }
+}

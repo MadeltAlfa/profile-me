@@ -14,7 +14,7 @@
       <link href="css/style.css" rel="stylesheet" type="text/css" />
 </head>
 
-<body class="bg-base-200 min-h-screen flex flex-col relative">
+<body class="bg-base-200 min-h-screen flex flex-col relative overflow-x-clip w-full">
 
       <!-- Navbar dengan backdrop blur -->
       <div class="navbar bg-base-100/80 backdrop-blur-lg shadow-lg sticky top-0 z-50 px-4 md:px-10" id="mainNavbar">
@@ -52,13 +52,13 @@
             <div class="absolute inset-0 flex items-center justify-center">
                   <div class="text-center text-white max-w-4xl px-4 z-10"
                         style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">
-                        <h1 class="text-5xl md:text-7xl font-bold mb-4 animate-on-scroll show stagger-1">
+                        <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold mb-4 animate-on-scroll show stagger-1">
                               <span
                                     class="bg-gradient-to-r from-white via-blue-100 to-white bg-clip-text text-transparent">
                                     Halo, Saya Nanda!
                               </span>
                         </h1>
-                        <p class="text-xl md:text-2xl mb-6 animate-on-scroll show stagger-2">
+                        <p class="text-lg sm:text-xl md:text-2xl mb-6 animate-on-scroll show stagger-2">
                               <span class="font-bold text-blue-200">Full Stack Developer</span> yang bersemangat
                               membangun aplikasi web yang efisien dan user-friendly.
                         </p>
@@ -81,7 +81,7 @@
                         </p>
 
                         <!-- Stats dengan animasi -->
-                        <div class="stats shadow-xl my-8 animate-on-scroll show stagger-3 bg-base-100">
+                        <div class="stats stats-vertical md:stats-horizontal shadow-xl my-8 animate-on-scroll show stagger-3 bg-base-100 w-full sm:w-auto">
                               <div class="stat place-items-center">
                                     <div class="stat-title">Projects</div>
                                     <div class="stat-value text-primary">15+</div>
@@ -948,8 +948,8 @@
                               full-time. Mari berkolaborasi untuk membuat sesuatu yang luar biasa!</p>
                   </div>
 
-                  <div class="flex flex-wrap gap-4 justify-center mb-8 animate-on-scroll">
-                        <div class="stats shadow-2xl bg-white/10 backdrop-blur-lg text-white">
+                  <div class="flex flex-col sm:flex-row flex-wrap gap-4 justify-center mb-8 animate-on-scroll">
+                        <div class="stats w-full sm:w-auto shadow-2xl bg-white/10 backdrop-blur-lg text-white">
                               <div class="stat place-items-center">
                                     <div class="stat-title text-white/80">Response Time</div>
                                     <div class="stat-value text-2xl">&lt; 24h</div>
@@ -965,7 +965,7 @@
 
                   <div class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll">
                         <a href="mailto:Nanda@example.com"
-                              class="btn btn-lg bg-white text-purple-600 hover:bg-gray-100 border-none shadow-2xl gap-2 glow-on-hover">
+                              class="btn btn-lg bg-white text-purple-600 hover:bg-gray-100 border-none shadow-2xl gap-2 glow-on-hover w-full sm:w-auto">
                               <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
                                     stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -974,7 +974,7 @@
                               Kirim Email
                         </a>
                         <a href="emailto:nannraamdh@gmail.com"
-                              class="btn btn-lg btn-outline border-white text-white hover:bg-white hover:text-purple-600 shadow-2xl gap-2">
+                              class="btn btn-lg btn-outline border-white text-white hover:bg-white hover:text-purple-600 shadow-2xl gap-2 w-full sm:w-auto">
                               <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
                                     stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -987,8 +987,8 @@
       </section>
 
       <!-- Footer -->
-      <footer class="footer footer-center p-10 bg-base-300 text-base-content">
-            <nav class="grid grid-flow-col gap-6">
+      <footer class="footer footer-center p-6 md:p-10 bg-base-300 text-base-content w-full overflow-hidden">
+            <nav class="flex flex-wrap justify-center gap-4 md:gap-6">
                   <a href="#home" class="link link-hover hover:text-primary transition-colors font-medium">Home</a>
                   <a href="#projects"
                         class="link link-hover hover:text-primary transition-colors font-medium">Projects</a>
@@ -998,7 +998,7 @@
                         class="link link-hover hover:text-primary transition-colors font-medium">Contact</a>
             </nav>
             <nav>
-                  <div class="grid grid-flow-col gap-6">
+                  <div class="grid grid-flow-col gap-4 md:gap-6">
                         <a href="#"
                               class="btn btn-circle btn-ghost hover:bg-primary hover:text-primary-content transition-all">
                               <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor"
@@ -1025,10 +1025,10 @@
                         </a>
                   </div>
             </nav>
-            <aside class="mt-4">
-                  <p class="font-medium">Copyright © 2025 - Dibuat dengan <span class="text-red-500">❤</span> oleh Nanda
+            <aside class="mt-4 max-w-full px-2 text-center">
+                  <p class="font-medium text-sm md:text-base break-words">Copyright © 2025 - Dibuat dengan <span class="text-red-500">❤</span> oleh Nanda
                         Developer</p>
-                  <p class="text-sm opacity-70 mt-2">All rights reserved</p>
+                  <p class="text-xs md:text-sm opacity-70 mt-2">All rights reserved</p>
             </aside>
       </footer>
 
